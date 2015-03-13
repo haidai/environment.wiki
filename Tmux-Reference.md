@@ -7,3 +7,8 @@ tmux a
 ```bash
 tmux source-file ~/.tmux.conf
 ````
+or Ctrl-B and then:
+```bash
+:source-file ~/.tmux.conf
+````
+
